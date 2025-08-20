@@ -1,0 +1,18 @@
+{
+    "name": "boost",
+    "version": "1.76.0",
+    "summary": "Boost C++ Libraries",
+    "homepage": "https://www.boost.org",
+    "license": {
+      "type": "Boost Software License",
+      "file": "LICENSE_1_0.txt"
+    },
+    "authors": "Boost Community",
+    "source": {
+      "http": "https://boostorg.jfrog.io/artifactory/main/release/1.76.0/source/boost_1_76_0.tar.gz",
+      "sha256": "79e6d3f986444e5a80afbeccdaf2d1c1cf964baa8d766d20859d653a16c39848"
+    },
+    "preserve_paths": "*",
+    "exclude_files": "bin"
+  }
+  

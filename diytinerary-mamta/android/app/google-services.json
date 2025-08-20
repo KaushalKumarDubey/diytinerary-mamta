@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "375891035518",
+    "project_id": "diytinerary-8816d",
+    "storage_bucket": "diytinerary-8816d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375891035518:android:23fcbc8ea3d2a004ff1f2f",
+        "android_client_info": {
+          "package_name": "com.singh.diytinerary"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "375891035518-9iso9jj036219l6o0q2smkn4rvf2eu8p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDD5UzzD0061ogggl9N97Fcm8kN2cCHGKE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "375891035518-9iso9jj036219l6o0q2smkn4rvf2eu8p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
